@@ -1,0 +1,5 @@
+- Next.js 14 App Router drives the UI and streams answers via SSE for near‑instant feedback.
+- Core components: `SearchBar`, `AnswerStream`, `CitationBadge`, `SourceDrawer`, `ControlsBar` manage query, response, citations, and controls.
+- Tailwind CSS provides utility‑first styling; accessible components use semantic HTML and ARIA labels.
+- React context stores the current query and streamed tokens so components remain in sync.
+- Component scaffold designed for extension with focus modes and export features.
